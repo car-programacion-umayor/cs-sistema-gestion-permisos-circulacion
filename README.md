@@ -6,6 +6,13 @@
 
 Aplicación de escritorio desarrollada en C# con Windows Forms para la centralización de datos de contribuyentes y la administración del parque vehicular asociado, integrando persistencia relacional mediante un servidor MySQL para garantizar la consistencia y disponibilidad de la información en entornos locales.
 
+## Credenciales de Acceso
+
+Para ejecutar la aplicación localmente e interactuar con los flujos de autenticación del sistema, utilice los siguientes registros preconfigurados en el ambiente de desarrollo:
+
+* **Usuario:** admin
+* **Contraseña:** 1234
+  
 ## Arquitectura del Sistema
 
 El sistema implementa una arquitectura multicapa orientada a objetos que asegura el aislamiento de responsabilidades y la integridad referencial de los datos procesados:
