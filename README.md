@@ -1,5 +1,9 @@
 # Sistema de Gestión de Permisos de Circulación
 
+**Asignatura:** Programación en C# (`cs-`)
+
+---
+
 Aplicación de escritorio desarrollada en C# con Windows Forms para la centralización de datos de contribuyentes y la administración del parque vehicular asociado, integrando persistencia relacional mediante un servidor MySQL para garantizar la consistencia y disponibilidad de la información en entornos locales.
 
 ## Arquitectura del Sistema
